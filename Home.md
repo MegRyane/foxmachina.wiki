@@ -4,7 +4,7 @@ How I created my first Drupal 8 site in Pantheon!
 
 Simple and easy at first for site builders.
 
-Step 1. Go to Pantheon.io website
+Step 1. Go to www.pantheon.io website
 Step 2. Create an account for free for your first dev-testing site.
 Step 3. Choose and Install Drupal 8 from pantheon
 Step 4. After installing your Drupal 8, explore your dashboard and administration menu. Check all those in the administration tabs. Familiarise yourself from Contents-to-people.
