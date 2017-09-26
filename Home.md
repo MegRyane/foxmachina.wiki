@@ -1,19 +1,6 @@
----
-title: Style Guide
-description: Formatting rules and guidelines for Pantheon's open-source documentation.
-contributors: [alexfornuto, rachelwhitton]
----
+## Welcome to the foxmachina wiki!
 
-All documentation repositories should adhere to a [style guide](https://en.wikipedia.org/wiki/Style_guide){.external}. This document serves to define and detail the style conventions used in Pantheon's Documentation.
-
-
-## Content Types
-The site features two distinct content types; **docs** and **guides**. We define docs as reference materials used to explain the behavior and intended use of Pantheon's platform features and service offerings. Guides are generally paginated and designed to walk the reader through a specific concept or task.
-
-
-##Welcome to the foxmachina wiki!
-
-##How I created my first Drupal 8 site in Pantheon!
+## How I created my first Drupal 8 site in Pantheon!
 
 - Step 1. Go to www.pantheon.io website
 - Step 2. Create an account for free for your first dev-testing site.
